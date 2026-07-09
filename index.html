@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riddi Siddi Collections | Kota</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{background:#faf8f6;color:#333;}
+header{background:#800020;color:#fff;padding:15px 8%;display:flex;justify-content:space-between;align-items:center;}
+.logo{font-size:32px;font-weight:700;}
+nav a{color:#fff;text-decoration:none;margin-left:25px;font-weight:500;}
+.hero{height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1500&q=80");background-size:cover;background-position:center;color:#fff;}
+.hero h1{font-size:60px;}
+.hero p{font-size:20px;margin-top:20px;}
+.btn{display:inline-block;margin-top:30px;padding:14px 35px;background:#d4af37;color:#000;text-decoration:none;border-radius:30px;font-weight:bold;}
+section{padding:70px 8%;}
+.title{text-align:center;font-size:35px;margin-bottom:50px;color:#800020;}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;}
+.product{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.1);}
+.cat{background:#fff;padding:30px;border-radius:15px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,.1);}
+.product img{width:100%;height:300px;object-fit:cover;}
+.product-content{padding:20px;}
+.price{font-size:22px;color:#800020;font-weight:bold;margin:10px 0;}
+button{background:#800020;color:#fff;padding:12px;width:100%;border:none;cursor:pointer;font-size:16px;border-radius:8px;}
+.payment{background:#fff5e6;padding:40px;border-radius:15px;line-height:2;}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+input,textarea{width:100%;padding:15px;margin-bottom:15px;border:1px solid #ddd;border-radius:8px;}
+footer{background:#222;color:#fff;text-align:center;padding:30px;}
+@media(max-width:768px){.hero h1{font-size:36px}.contact{grid-template-columns:1fr}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo">Riddi Siddi Collections</div>
+<nav><a href="#">Home</a><a href="#">Collections</a><a href="#">New Arrivals</a><a href="#">Sale</a><a href="#">Contact</a></nav>
+</header>
+<section class="hero"><div><h1>Elegance In Every Thread</h1><p>Premium Sarees • Kurtis • Dress Materials • Lehengas</p><a class="btn" href="#">Shop Now</a></div></section>
+<section><h2 class="title">Shop By Category</h2><div class="categories"><div class="cat">🌸 Sarees</div><div class="cat">👗 Kurtis</div><div class="cat">💃 Lehengas</div><div class="cat">🧵 Dress Materials</div><div class="cat">✨ Gowns</div><div class="cat">👧 Kids Wear</div></div></section>
+<section><h2 class="title">Featured Products</h2><div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"><div class="product-content"><h3>Designer Saree</h3><div class="price">₹1,999</div><button>Add To Cart</button></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80"><div class="product-content"><h3>Party Kurti</h3><div class="price">₹899</div><button>Add To Cart</button></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1583391733981-84983b85d9b6?auto=format&fit=crop&w=700&q=80"><div class="product-content"><h3>Wedding Lehenga</h3><div class="price">₹5,999</div><button>Add To Cart</button></div></div>
+</div></section>
+<section><h2 class="title">Payment Options</h2><div class="payment">✅ Cash On Delivery (COD)<br>✅ Google Pay (GPay)<br>✅ PhonePe<br>✅ Paytm<br>✅ UPI Payment<br>✅ Debit Card<br>✅ Credit Card<br>✅ Net Banking</div></section>
+<section><h2 class="title">About Us</h2><p style="text-align:center;font-size:18px;line-height:1.8">Welcome to <b>Riddi Siddi Collections</b>, Kota's trusted destination for elegant ethnic fashion.</p></section>
+<section><h2 class="title">Contact Us</h2><div class="contact"><div><h3>Store Information</h3><p><b>Owner:</b> Seema Agrawal</p><p><b>Phone:</b> 8109853972</p><p><b>Location:</b> Kota, Rajasthan - 325003</p></div><div><input placeholder="Your Name"><input placeholder="Mobile Number"><textarea rows="5" placeholder="Your Message"></textarea><button>Send Message</button></div></div></section>
+<footer>© 2026 Riddi Siddi Collections | All Rights Reserved</footer>
+</body></html>
